@@ -13,7 +13,7 @@ public class ServerStarter {
 			if (server.isConnected()) {
 				System.out.println("Started server successfully.");
 			}
-		} catch (NECantStartServer e) {
+		} catch (NNCantStartServer e) {
 			e.printStackTrace();
 		}
 	}
@@ -90,7 +90,7 @@ public class ServerStarter {
 			if (server.isConnected()) {
 				System.out.println("Started server successfully.");
 			}
-		} catch (NECantStartServer e) {
+		} catch (NNCantStartServer e) {
 			e.printStackTrace();
 		}
 	}
